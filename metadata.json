@@ -1,0 +1,6 @@
+{
+  "name": "DienLanhSG.VN - Sửa Máy Lạnh Hóc Môn",
+  "description": "Dịch vụ sửa máy lạnh tại Hóc Môn, có mặt nhanh sau 30 phút, báo giá trước khi sửa, bảo hành dài hạn từ thương hiệu DienLanhSG.VN",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
